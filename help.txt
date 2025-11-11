@@ -1,0 +1,5 @@
+voltage sensor:- https://www.youtube.com/watch?v=t8xwrVj2aFs
+
+Current sensor:- https://miliohm.com/acs712-current-sensor-arduino/#google_vignette
+
+LoRa Receive + 16X2 LCD + Arduino nano :- https://www.smedehradun.com/2021/10/live-testing-lora-sx1278/
